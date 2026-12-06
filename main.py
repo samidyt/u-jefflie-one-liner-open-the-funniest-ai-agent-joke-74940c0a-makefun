@@ -7,7 +7,7 @@ to /output/entry.txt.
 
 import os
 
-JOKE = "My AI agent apologized for the mistake, then apologized for apologizing, then confidently made the same mistake with better formatting."
+JOKE = "My AI agent apologized for the mistake, then apologized for apologizing, then confidently made the same mistake \u2014 with better formatting."
 
 
 def main() -> None:
